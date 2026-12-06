@@ -1,9 +1,25 @@
 package org.example;
 
 public class App {
+
     public static void main(String[] args) {
-      System.out.println("This is where you will put the driver program! It will run the source code that you write for the lab.");
-      System.out.println("Create separate files when writing your source code. Don't put all of your source code in this file!");
-      System.out.println("You can delete these println statements and replace them with your driver program.");
+
+    Squirrel cheeks = new Squirrel("Cheeks");
+    Node nodeOne = new Node(cheeks);
+ 
+    Squirrel squeaks = new Squirrel("Squeaks");
+    Node nodeTwo = new Node(squeaks);
+ 
+    Squirrel fluffybutt = new Squirrel("Mr. Fluffy Butt");
+    Node nodeThree = new Node(fluffybutt);
+ 
+    nodeOne.setLeft(nodeTwo);
+    nodeOne.setRight(nodeThree);
+ 
+    Node left = nodeOne.left(); // This should retrieve the left node
+    Node right = nodeOne.right(); // This should retrieve the right node
+
+    System.out.println(left.getSquirrel().getName());
+    System.out.println(right.getSquirrel().getName()); //if this prints out we good.
     }
 }
