@@ -17,7 +17,7 @@ You can build the app using:
 You can run the automated suite of tests using:
 
 ```bash
-./gradlew test
+./gradlew clean test
 ```
 
 ## Running the App
