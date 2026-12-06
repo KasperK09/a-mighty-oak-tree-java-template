@@ -5,3 +5,5 @@ public class Example {
     return "This is an example of a class and a method. You can delete this file and replace it with the code for your lab.";
   }
 }
+
+//now it should be .java
